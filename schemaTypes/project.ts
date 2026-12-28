@@ -95,6 +95,12 @@ export default defineType({
       validation: (Rule) => Rule.min(1),
     }),
     defineField({
+      name: 'problem',
+      title: 'Problem & Context',
+      type: 'array',
+      of: [{type: 'block'}, {type: 'image', options: {hotspot: true}}],
+    }),
+    defineField({
       name: 'outcome',
       title: 'Outcome',
       type: 'array',
